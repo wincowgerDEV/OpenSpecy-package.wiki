@@ -1,5 +1,3 @@
-# How to contribute via GitHub
-
 ## Getting started with some video tutorials
 
 * For absolute beginners: https://youtu.be/8Dd7KRpKeaE
