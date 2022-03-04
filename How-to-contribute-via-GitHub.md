@@ -12,7 +12,7 @@
 
 git is a distributed version control system; GitHub is an online platform for git. 
 
-<img src="https://gitbookdown.dallasdatascience.com/img/git_branch_merge.png" width="50%" />
+<img src="https://gitbookdown.dallasdatascience.com/img/git_branch_merge.png" width="66%" />
 
 _(Source: [Git & GitHub Tutorial for Scientists: It’s Not Only for Programmers](https://gitbookdown.dallasdatascience.com/))_
 
