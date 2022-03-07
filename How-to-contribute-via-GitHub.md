@@ -31,8 +31,8 @@ _(Source: [Git & GitHub Tutorial for Scientists: It’s Not Only for Programmers
 ## Fork-branch-pull workflow for Open Specy
 
 1. Fork a GitHub repository: navigate to a repository on GitHub and click the Fork button on the top right.
-2. Clone the repository locally: `git clone https://github.com/<your username>/OpenSpecy.git`.
-3. Link the local clone to the original remote repository; this is typically called "upstream" repository: `git remote add upstream https://github.com/wincowgerDEV/OpenSpecy.git`.
+2. Clone the repository locally: `git clone https://github.com/<your username>/OpenSpecy-package.git`.
+3. Link the local clone to the original remote repository; this is typically called "upstream" repository: `git remote add upstream https://github.com/wincowgerDEV/OpenSpecy-package.git`.
 4. Create a new branch (here called "new_feature", this should be a descriptive name): `git checkout -b new_feature`.\
    _Note: creating branches does not require the command line but may be easily done from the RStudio "git" tab._
 5. Make the desired changes to the local repository on this branch and commit those changes: `git commit -m "This is an awesome new feature"`.\
